@@ -146,3 +146,8 @@ body{
 .big-img .card ul li.active{
     background: #fff;
 }
+.shake{
+    animation-name: shake;
+    animation-duration: 1.5s;
+    animation-iteration-count: 1;
+}
